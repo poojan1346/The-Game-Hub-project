@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Games - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <h3>🎮 The Game Hub 🎮</h3>
+        <h4>Manage Games</h4>
+    </header>
+    <nav>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="admin-games.html" class="active">Manage Games</a>
+        <a href="admin-users.html">Manage Users</a>
+        <a href="admin-orders.html">Manage Orders</a>
+        <a href="admin-settings.html">Manage Profile</a>
+        <a href="admin-login.html">Login</a>
+    </nav>
+
+
+    <!-- Main Content -->
+    <section class="admin-container">
+
+
+        <!-- Add New Game Form -->
+        <div class="form-container">
+            <h3>Add New Game</h3>
+            <form>
+                <input type="text" placeholder="Game Title" required>
+                <input type="text" placeholder="Category" required>
+                <input type="number" placeholder="Price (₹)" required>
+                <input id="gameurl" type="url" placeholder="Image URL" required>
+                <button type="submit" class="add-btn">Add Game</button>
+            </form>
+        </div>
+
+        <!-- Game Table -->
+        <div class="table-container">
+            <h3>Game List</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Game ID</th>
+                        <th>Title</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Image</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#101</td>
+                        <td>Call of Duty</td>
+                        <td>Action</td>
+                        <td>₹1499</td>
+                        <td><img src="https://via.placeholder.com/80" alt="Game"></td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>#102</td>
+                        <td>FIFA 25</td>
+                        <td>Sports</td>
+                        <td>₹1999</td>
+                        <td><img src="https://via.placeholder.com/80" alt="Game"></td>
+                        <td>
+                            <button class="edit-btn">Edit</button>
+                            <button class="delete-btn">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+  <div class="footer-container">
+    <div class="footer-links">
+      <h3>Admin Links</h3>
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-games.html">Manage Games</a>
+      <a href="admin-users.html">Manage Users</a>
+      <a href="admin-orders.html">Manage Orders</a>
+      <a href="admin-settings.html">Manage Profile</a>
+    </div>
+
+    <div class="footer-info">
+      <h3>Support</h3>
+      <a href="admin-login.html">Admin Login</a>
+      <a href="privacypolicy.html">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <p>Customer Care: +91 7894561231</p>
+    </div>
+
+    <div class="footer-about">
+      <h3>About Admin Panel</h3>
+      <p>Manage The Game Hub content — including games, users, orders, and settings. Simplify your workflow and keep everything organized.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 The Game Hub | Admin Dashboard | All Rights Reserved</p>
+  </div>
+</footer>
+
+    
+</body>
+
+</html>
